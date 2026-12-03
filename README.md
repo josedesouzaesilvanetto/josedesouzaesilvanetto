@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Banner Institucional Jose Neto" src="./banner.svg?v=5fce9a24"/>
+<img width="100%" alt="Banner Institucional Jose Neto" src="./banner.svg?v=6718ed7a"/>
 
 <br/>
 
@@ -16,10 +16,10 @@
     <img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/>
   </a>
   <a href="https://github.com/josedesouzaesilvanetto">
-    <img alt="Contribuicoes" src="https://img.shields.io/badge/Contribui%C3%A7%C3%B5es_2026-2692-005CA9?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
+    <img alt="Contribuicoes" src="https://img.shields.io/badge/Contribui%C3%A7%C3%B5es_2026-2711-005CA9?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
   </a>
   <a href="https://github.com/josedesouzaesilvanetto">
-    <img alt="Repositorios" src="https://img.shields.io/badge/Reposit%C3%B3rios_Ativos-70-10B981?style=for-the-badge&amp;logo=git&amp;logoColor=white"/>
+    <img alt="Repositorios" src="https://img.shields.io/badge/Reposit%C3%B3rios_Ativos-71-10B981?style=for-the-badge&amp;logo=git&amp;logoColor=white"/>
   </a>
 </p>
 
@@ -80,12 +80,12 @@ Desenvolvo soluções corporativas de ponta a ponta: desde a extração, reconci
 
 <div align="center">
   <a href="https://github.com/josedesouzaesilvanetto">
-    <img width="49%" alt="GitHub Engineering Stats" src="./github-stats.svg?v=5fce9a24"/>
-    <img width="49%" alt="Top Languages" src="./top-langs.svg?v=5fce9a24"/>
+    <img width="49%" alt="GitHub Engineering Stats" src="./github-stats.svg?v=6718ed7a"/>
+    <img width="49%" alt="Top Languages" src="./top-langs.svg?v=6718ed7a"/>
   </a>
   <br/><br/>
   <a href="https://github.com/josedesouzaesilvanetto">
-    <img width="99%" alt="GitHub Streak e Ritmo Recente" src="./streak.svg?v=5fce9a24"/>
+    <img width="99%" alt="GitHub Streak e Ritmo Recente" src="./streak.svg?v=6718ed7a"/>
   </a>
 </div>
 
@@ -108,6 +108,6 @@ Desenvolvo soluções corporativas de ponta a ponta: desde a extração, reconci
 
 <div align="center">
 
-<img width="100%" alt="Footer Institucional" src="./footer.svg?v=5fce9a24"/>
+<img width="100%" alt="Footer Institucional" src="./footer.svg?v=6718ed7a"/>
 
 </div>
