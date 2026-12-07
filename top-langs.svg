@@ -30,12 +30,12 @@
 
   <!-- Barra Proporcional Empilhada -->
   <g clip-path="url(#barClip)">
-    <rect x="24.00" y="68.0" width="312.00" height="10" fill="#3572A5"/>
-    <rect x="336.00" y="68.0" width="43.51" height="10" fill="#E38C00"/>
-    <rect x="379.51" y="68.0" width="31.28" height="10" fill="#3178C6"/>
-    <rect x="410.79" y="68.0" width="29.27" height="10" fill="#F1E05A"/>
-    <rect x="440.06" y="68.0" width="21.48" height="10" fill="#E34C26"/>
-    <rect x="461.54" y="68.0" width="9.46" height="10" fill="#2B7489"/>
+    <rect x="24.00" y="68.0" width="311.85" height="10" fill="#3572A5"/>
+    <rect x="335.85" y="68.0" width="43.48" height="10" fill="#E38C00"/>
+    <rect x="379.33" y="68.0" width="31.26" height="10" fill="#3178C6"/>
+    <rect x="410.60" y="68.0" width="29.48" height="10" fill="#F1E05A"/>
+    <rect x="440.08" y="68.0" width="21.47" height="10" fill="#E34C26"/>
+    <rect x="461.55" y="68.0" width="9.45" height="10" fill="#2B7489"/>
   </g>
 
   <!-- Legenda 2 Colunas -->
@@ -64,7 +64,7 @@
     <g transform="translate(252, 130)">
       <circle cx="6" cy="7" r="5" fill="#F1E05A"/>
       <text x="18" y="11" fill="#F0F6FC" font-size="12.5" font-weight="600">JavaScript</text>
-      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">6.5%</text>
+      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">6.6%</text>
       <rect x="18" y="16" width="180" height="4" rx="2" fill="#21262D"/>
       <rect x="18" y="16" width="9.2" height="4" rx="2" fill="#F1E05A"/>
     </g>
