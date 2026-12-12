@@ -30,11 +30,11 @@
 
   <!-- Barra Proporcional Empilhada -->
   <g clip-path="url(#barClip)">
-    <rect x="24.00" y="68.0" width="314.98" height="10" fill="#3572A5"/>
-    <rect x="338.98" y="68.0" width="43.07" height="10" fill="#E38C00"/>
-    <rect x="382.05" y="68.0" width="29.37" height="10" fill="#3178C6"/>
+    <rect x="24.00" y="68.0" width="314.99" height="10" fill="#3572A5"/>
+    <rect x="338.99" y="68.0" width="43.07" height="10" fill="#E38C00"/>
+    <rect x="382.06" y="68.0" width="29.37" height="10" fill="#3178C6"/>
     <rect x="411.42" y="68.0" width="27.71" height="10" fill="#F1E05A"/>
-    <rect x="439.13" y="68.0" width="22.38" height="10" fill="#E34C26"/>
+    <rect x="439.14" y="68.0" width="22.37" height="10" fill="#E34C26"/>
     <rect x="461.51" y="68.0" width="9.49" height="10" fill="#2B7489"/>
   </g>
 
