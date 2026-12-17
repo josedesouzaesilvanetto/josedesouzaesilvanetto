@@ -30,12 +30,12 @@
 
   <!-- Barra Proporcional Empilhada -->
   <g clip-path="url(#barClip)">
-    <rect x="24.00" y="68.0" width="316.20" height="10" fill="#3572A5"/>
-    <rect x="340.20" y="68.0" width="38.99" height="10" fill="#E38C00"/>
-    <rect x="379.20" y="68.0" width="30.59" height="10" fill="#3178C6"/>
-    <rect x="409.78" y="68.0" width="29.19" height="10" fill="#F1E05A"/>
-    <rect x="438.97" y="68.0" width="22.54" height="10" fill="#E34C26"/>
-    <rect x="461.51" y="68.0" width="9.49" height="10" fill="#2B7489"/>
+    <rect x="24.00" y="68.0" width="316.21" height="10" fill="#3572A5"/>
+    <rect x="340.21" y="68.0" width="38.89" height="10" fill="#E38C00"/>
+    <rect x="379.10" y="68.0" width="30.50" height="10" fill="#3178C6"/>
+    <rect x="409.60" y="68.0" width="29.12" height="10" fill="#F1E05A"/>
+    <rect x="438.71" y="68.0" width="22.60" height="10" fill="#E34C26"/>
+    <rect x="461.31" y="68.0" width="9.69" height="10" fill="#2B7489"/>
   </g>
 
   <!-- Legenda 2 Colunas -->
@@ -71,14 +71,14 @@
     <g transform="translate(24, 162)">
       <circle cx="6" cy="7" r="5" fill="#E34C26"/>
       <text x="18" y="11" fill="#F0F6FC" font-size="12.5" font-weight="600">HTML5 &amp; CSS3</text>
-      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">5.0%</text>
+      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">5.1%</text>
       <rect x="18" y="16" width="180" height="4" rx="2" fill="#21262D"/>
       <rect x="18" y="16" width="7.1" height="4" rx="2" fill="#E34C26"/>
     </g>
     <g transform="translate(252, 162)">
       <circle cx="6" cy="7" r="5" fill="#2B7489"/>
       <text x="18" y="11" fill="#F0F6FC" font-size="12.5" font-weight="600">PowerShell &amp; Shell</text>
-      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">2.1%</text>
+      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">2.2%</text>
       <rect x="18" y="16" width="180" height="4" rx="2" fill="#21262D"/>
       <rect x="18" y="16" width="6.0" height="4" rx="2" fill="#2B7489"/>
     </g>
