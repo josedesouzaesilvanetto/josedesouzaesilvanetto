@@ -30,12 +30,12 @@
 
   <!-- Barra Proporcional Empilhada -->
   <g clip-path="url(#barClip)">
-    <rect x="24.00" y="68.0" width="289.07" height="10" fill="#3572A5"/>
-    <rect x="313.07" y="68.0" width="68.87" height="10" fill="#3178C6"/>
-    <rect x="381.94" y="68.0" width="31.16" height="10" fill="#E38C00"/>
-    <rect x="413.09" y="68.0" width="25.72" height="10" fill="#F1E05A"/>
-    <rect x="438.82" y="68.0" width="20.95" height="10" fill="#E34C26"/>
-    <rect x="459.77" y="68.0" width="11.23" height="10" fill="#2B7489"/>
+    <rect x="24.00" y="68.0" width="288.99" height="10" fill="#3572A5"/>
+    <rect x="312.99" y="68.0" width="69.10" height="10" fill="#3178C6"/>
+    <rect x="382.09" y="68.0" width="31.10" height="10" fill="#E38C00"/>
+    <rect x="413.19" y="68.0" width="25.68" height="10" fill="#F1E05A"/>
+    <rect x="438.87" y="68.0" width="20.92" height="10" fill="#E34C26"/>
+    <rect x="459.79" y="68.0" width="11.21" height="10" fill="#2B7489"/>
   </g>
 
   <!-- Legenda 2 Colunas -->
@@ -50,7 +50,7 @@
     <g transform="translate(252, 98)">
       <circle cx="6" cy="7" r="5" fill="#3178C6"/>
       <text x="18" y="11" fill="#F0F6FC" font-size="12.5" font-weight="600">TypeScript</text>
-      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">15.4%</text>
+      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">15.5%</text>
       <rect x="18" y="16" width="180" height="4" rx="2" fill="#21262D"/>
       <rect x="18" y="16" width="21.6" height="4" rx="2" fill="#3178C6"/>
     </g>
@@ -59,14 +59,14 @@
       <text x="18" y="11" fill="#F0F6FC" font-size="12.5" font-weight="600">SQL / T-SQL</text>
       <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">7.0%</text>
       <rect x="18" y="16" width="180" height="4" rx="2" fill="#21262D"/>
-      <rect x="18" y="16" width="9.8" height="4" rx="2" fill="#E38C00"/>
+      <rect x="18" y="16" width="9.7" height="4" rx="2" fill="#E38C00"/>
     </g>
     <g transform="translate(252, 130)">
       <circle cx="6" cy="7" r="5" fill="#F1E05A"/>
       <text x="18" y="11" fill="#F0F6FC" font-size="12.5" font-weight="600">JavaScript</text>
-      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">5.8%</text>
+      <text x="198" y="11" text-anchor="end" fill="#8B949E" font-size="12" font-weight="700">5.7%</text>
       <rect x="18" y="16" width="180" height="4" rx="2" fill="#21262D"/>
-      <rect x="18" y="16" width="8.1" height="4" rx="2" fill="#F1E05A"/>
+      <rect x="18" y="16" width="8.0" height="4" rx="2" fill="#F1E05A"/>
     </g>
     <g transform="translate(24, 162)">
       <circle cx="6" cy="7" r="5" fill="#E34C26"/>
